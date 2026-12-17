@@ -1,5 +1,10 @@
 (function () {
   var articles = [
+    { title: "2027년 1월 연말정산 간소화 일정과 달라진 공제", url: "/year-end-settlement-2027.html", keywords: "2027 연말정산 간소화 1월 15일 월세 공제 학원비 카드 한도 일괄제공" },
+    { title: "2027년 최저임금 시급과 월급 환산, 미달 확인", url: "/minimum-wage-2027.html", keywords: "2027 최저임금 시급 10700 월급 환산 주휴수당 미달 알바" },
+    { title: "2027년 기초연금 선정기준액과 지급액 확인 순서", url: "/basic-pension-2027.html", keywords: "2027 기초연금 선정기준액 지급액 38만원 1962년생 신청 부부감액" },
+    { title: "2027년 5월 종합소득세 신고 대상과 홈택스 순서", url: "/global-income-tax.html", keywords: "2027 종합소득세 신고기간 5월 프리랜서 홈택스 모두채움 대상" },
+    { title: "4월 건강보험료가 달라지는 이유와 고지서 보는 법", url: "/health-premium-april.html", keywords: "4월 건강보험료 인상 정산 보수총액 연말정산 환급 분할납부 직장" },
     { title: "연말정산 미리보기로 11~12월에 환급 늘리는 법", url: "/year-end-preview.html", keywords: "연말정산 미리보기 11월 12월 환급 카드 연금저축 IRP" },
     { title: "육아휴직급여 신청방법과 월 수령액 확인", url: "/parental-leave-benefit.html", keywords: "육아휴직급여 육아휴직 신청 수령액 고용24 6+6" },
     { title: "부모급여·첫만남이용권·아동수당 한 번에 정리", url: "/parent-benefit.html", keywords: "부모급여 첫만남이용권 아동수당 출산 지원금 행복출산" },
